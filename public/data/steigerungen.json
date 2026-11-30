@@ -1,307 +1,8 @@
 {
- "stand": "2026-11-28T14:15:15.509Z",
+ "stand": "2026-11-30T16:58:12.107Z",
  "demo": false,
  "version": 3,
  "objekte": [
-  {
-   "id": "KK08-0000001111",
-   "art": "konkurs",
-   "status": "vorbei",
-   "kategorie": "EFH",
-   "titel": "Einfamilienhaus in Oberwil",
-   "kanton": "BL",
-   "gemeinde": "Oberwil",
-   "grundbuch": "Oberwil",
-   "grundstueckNr": [
-    "41"
-   ],
-   "egrid": [],
-   "egid": [],
-   "adresse": {
-    "strasse": "Therwilerstrasse 66",
-    "plz": "4104",
-    "ort": "Oberwil"
-   },
-   "schaetzung": 3600000,
-   "beschreibung": "Grundbuch Oberwil, Liegenschaft Nr. 41, haltend 1'457 m2. Einfamilienhaus, Therwilerstrasse 66, 4104 Oberwil. Konkursamtliche Schätzung CHF 3'600'000.00. Dokumentation unter www.bl.ch/baka-steigerung.",
-   "steigerung": {
-    "datum": "2026-10-14",
-    "zeit": "14:30",
-    "ort": "Konferenzraum Nr. 004a der Sicherheitsdirektion BL, Amtshausgasse 7, 4410 Liestal"
-   },
-   "besichtigung": "16.09.2026",
-   "auflage": "12.08.2026 bis 22.08.2026",
-   "verwertung": {
-    "durch": "konkurs"
-   },
-   "amt": {
-    "name": "Betreibungs- und Konkursamt des Kantons Basel-Landschaft - Abteilung Konkurse",
-    "adresse": "Eichenweg 12, 4410 Liestal",
-    "web": "www.bl.ch/baka-steigerung."
-   },
-   "quelle": {
-    "nummer": "KK08-0000001111",
-    "id": "86f8f9ef-4c76-4012-b6b9-f13fa6bb2bde",
-    "url": "https://www.shab.ch/#!/search/publications/detail/86f8f9ef-4c76-4012-b6b9-f13fa6bb2bde",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/86f8f9ef-4c76-4012-b6b9-f13fa6bb2bde/xml",
-    "datum": "2026-08-12",
-    "sprache": "de"
-   },
-   "lat": 47.510169982910156,
-   "lon": 7.561550617218018,
-   "genau": true,
-   "gebaeude": {
-    "egid": "409967",
-    "baujahr": 1947,
-    "geschosse": 3,
-    "wohnungen": 1,
-    "grundflaeche": 79,
-    "heizung": "Heizöl",
-    "fossil": true,
-    "klasse": 1110,
-    "wohnflaeche": 120,
-    "zimmer": 7
-   }
-  },
-  {
-   "id": "SB01-0000004882",
-   "art": "betreibung",
-   "status": "vorbei",
-   "kategorie": "EFH",
-   "titel": "Einfamilienhaus in Wiler b",
-   "kanton": "BE",
-   "grundstueckNr": [],
-   "egrid": [],
-   "egid": [],
-   "adresse": {
-    "strasse": "Müliacherweg 8",
-    "plz": "3428",
-    "ort": "Wiler b"
-   },
-   "beschreibung": "Wiler bei Utzenstorf Gbbl.-Nr. 284\nGartenanlage, 978 m 2\nWohnhaus, 222 m 2\nMüliacherweg 8, 3428 Wiler b. Utzenstorf\nGarage, 45 m 2\nMüliacherweg 8a, 3428 Wiler b. Utzenstorf",
-   "steigerung": {
-    "datum": "2026-10-14",
-    "zeit": "14:30",
-    "ort": "Betreibungsamt Emmental-Oberaargau, Dienststelle Emmental,, Eingang Dunantstrasse 7B, 3400 Burgdorf,, (3. Stock, Sitzungszimmer Emme)"
-   },
-   "auflage": "16.09.2026",
-   "eingabefrist": "2026-08-25",
-   "amt": {
-    "name": "Betreibungsamt Emmental-Oberaargau, Dienststelle Emmental",
-    "adresse": "Dunantstrasse 7c, 3400 Burgdorf"
-   },
-   "quelle": {
-    "nummer": "SB01-0000004882",
-    "id": "f8e4c93f-0bef-41ee-a967-306c2e656f1b",
-    "url": "https://www.shab.ch/#!/search/publications/detail/f8e4c93f-0bef-41ee-a967-306c2e656f1b",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/f8e4c93f-0bef-41ee-a967-306c2e656f1b/xml",
-    "datum": "2026-08-05",
-    "sprache": "de"
-   },
-   "lat": 47.1505241394043,
-   "lon": 7.553379535675049,
-   "genau": true,
-   "gebaeude": {
-    "egid": "190186201",
-    "baujahr": 2012,
-    "geschosse": 2,
-    "wohnungen": 1,
-    "grundflaeche": 222,
-    "heizung": "Fernwärme",
-    "fossil": false,
-    "klasse": 1110,
-    "wohnflaeche": 420,
-    "zimmer": 8
-   }
-  },
-  {
-   "id": "SB01-0000004881",
-   "art": "betreibung",
-   "status": "vorbei",
-   "kategorie": "MFH",
-   "titel": "Mehrfamilienhaus in Wasen im Emmental",
-   "kanton": "BE",
-   "grundstueckNr": [],
-   "egrid": [],
-   "egid": [],
-   "adresse": {
-    "strasse": "Dorfstrasse 13",
-    "plz": "3457",
-    "ort": "Wasen im Emmental"
-   },
-   "beschreibung": "Sumiswald Gbbl.-Nr. 1273\nGebäude, 148 m²\nTrottoir, 16 m²\nÜbrige befestigte Fläche, 35 m²\nGartenanlage, 99 m²\nWohn- und Geschäftshaus, 148 m²\nDorfstrasse 13, 3457 Wasen im Emmental",
-   "steigerung": {
-    "datum": "2026-10-14",
-    "zeit": "09:00",
-    "ort": "Betreibungsamt Emmental-Oberaargau, Dienststelle Emmental,, Eingang Dunantstrasse 7B, 3400 Burgdorf, (3. Stock, Sitzungszimmer Emme)"
-   },
-   "auflage": "16.09.2026",
-   "eingabefrist": "2026-08-25",
-   "amt": {
-    "name": "Betreibungsamt Emmental-Oberaargau, Dienststelle Emmental",
-    "adresse": "Dunantstrasse 7c, 3400 Burgdorf"
-   },
-   "quelle": {
-    "nummer": "SB01-0000004881",
-    "id": "2ce76b88-2d3c-470b-abd3-2f4428e5316c",
-    "url": "https://www.shab.ch/#!/search/publications/detail/2ce76b88-2d3c-470b-abd3-2f4428e5316c",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/2ce76b88-2d3c-470b-abd3-2f4428e5316c/xml",
-    "datum": "2026-08-05",
-    "sprache": "de"
-   },
-   "lat": 47.043521881103516,
-   "lon": 7.796168327331543,
-   "genau": true,
-   "gebaeude": {
-    "egid": "1444755",
-    "baujahr": 1999,
-    "geschosse": 3,
-    "wohnungen": 1,
-    "grundflaeche": 148,
-    "heizung": "Holz",
-    "fossil": false,
-    "wohnflaeche": 80,
-    "zimmer": 8
-   }
-  },
-  {
-   "id": "SB01-0000004880",
-   "art": "betreibung",
-   "status": "vorbei",
-   "kategorie": "EFH",
-   "titel": "Einfamilienhaus in Oberburg",
-   "kanton": "BE",
-   "grundstueckNr": [],
-   "egrid": [],
-   "egid": [],
-   "adresse": {
-    "strasse": "Schwandgasse 22a",
-    "plz": "3414",
-    "ort": "Oberburg"
-   },
-   "beschreibung": "Oberburg, Gbbl.-Nr. 1488-2\nWohnung im 1. OG rechts mit Nebenraum im EG\nSchwandgasse 22a, 3414 Oberburg",
-   "steigerung": {
-    "datum": "2026-10-14",
-    "zeit": "11:00",
-    "ort": "Betreibungsamt Emmental-Oberaargau, Dienststelle Emmental,, Eingang Dunantstrasse 7B, 3400 Burgdorf, (3. Stock, Sitzungszimmer Emme)"
-   },
-   "auflage": "16.09.2026",
-   "eingabefrist": "2026-08-25",
-   "amt": {
-    "name": "Betreibungsamt Emmental-Oberaargau, Dienststelle Emmental",
-    "adresse": "Dunantstrasse 7c, 3400 Burgdorf"
-   },
-   "quelle": {
-    "nummer": "SB01-0000004880",
-    "id": "8f8b9718-1075-421d-8edd-eb2501c6b6d2",
-    "url": "https://www.shab.ch/#!/search/publications/detail/8f8b9718-1075-421d-8edd-eb2501c6b6d2",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/8f8b9718-1075-421d-8edd-eb2501c6b6d2/xml",
-    "datum": "2026-08-05",
-    "sprache": "de"
-   },
-   "lat": 47.035987854003906,
-   "lon": 7.626034736633301,
-   "genau": true,
-   "gebaeude": {
-    "egid": "191982218",
-    "baujahr": 2024,
-    "geschosse": 3,
-    "wohnungen": 5,
-    "grundflaeche": 258,
-    "heizung": "Luft (Wärmepumpe)",
-    "fossil": false,
-    "klasse": 1122,
-    "wohnflaeche": 537,
-    "zimmer": 17
-   }
-  },
-  {
-   "id": "SB01-0000004921",
-   "art": "betreibung",
-   "status": "vorbei",
-   "kategorie": "Grundstueck",
-   "titel": "Grundstück in Ayent",
-   "kanton": "VS",
-   "gemeinde": "Ayent",
-   "grundbuch": "Ayent",
-   "grundstueckNr": [
-    "3660"
-   ],
-   "egrid": [],
-   "egid": [],
-   "schaetzung": 1230000,
-   "beschreibung": "Deux maisons contiguës (dont l'une à construire)\nCommune d'Ayent\n- Parcelle N° 3660 , plan N° 35, nom local : &#34;Le champ de la Pierre&#34;, surface totale de 2'050 m2 soit, un bâtiment de 242 m2, un autre revêtement dur de 194 m2, un jardin de 410 m2, une autre surface verte de 964 m2 et ne forêt dense de 240 m2\nEstimation de l'office selon rapport d'expertise: CHF 1'230'000.00",
-   "steigerung": {
-    "datum": "2026-10-15",
-    "zeit": "11:00",
-    "ort": "Relais du Valais, Rte de l'Abbaye 35, 1963 Vétroz"
-   },
-   "eingabefrist": "2026-09-03",
-   "verwertung": {
-    "durch": "pfand"
-   },
-   "amt": {
-    "name": "Office des poursuites des districts de Sion, Hérens et Conthey",
-    "adresse": "Rue de la Piscine 10, 1950 Sion",
-    "email": "florent.fournier@admin.vs.ch",
-    "web": "www.vs.ch/web/spf/encheres."
-   },
-   "quelle": {
-    "nummer": "SB01-0000004921",
-    "id": "b7a0f7ce-813c-4f01-b249-4f0f8600fcb7",
-    "url": "https://www.shab.ch/#!/search/publications/detail/b7a0f7ce-813c-4f01-b249-4f0f8600fcb7",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/b7a0f7ce-813c-4f01-b249-4f0f8600fcb7/xml",
-    "datum": "2026-08-14",
-    "sprache": "fr"
-   },
-   "lat": 46.31902313232422,
-   "lon": 7.416604518890381,
-   "genau": false
-  },
-  {
-   "id": "SB01-0000004919",
-   "art": "betreibung",
-   "status": "vorbei",
-   "kategorie": "EFH",
-   "titel": "Einfamilienhaus in Chamoson",
-   "kanton": "VS",
-   "gemeinde": "Chamoson",
-   "grundbuch": "Chamoson",
-   "grundstueckNr": [
-    "7862",
-    "7858"
-   ],
-   "egrid": [],
-   "egid": [],
-   "schaetzung": 315000,
-   "beschreibung": "Maison de 2 logements et jardin/places de parc à St-Pierre-de-Clages\n- Parcelle N° 7862 , plan N° 42, nom local : &#34;Saint-Pierre&#34;, commune de Chamoson, surface totale: 196 m2, bâtiment(s) : 145 m2, route, chemin : 5 m2, autre revêtement dur : 46 m2\n- Parcelle N° 7858 , plan N° 42, nom local : &#34;La Portette&#34;, commune de Chamoson, surface totale : 132 m2, autre revêtement dur : 24 m2, jardin : 108 m2\nEstimation de l'office selon rapport d'expertise: CHF 315'000.00",
-   "steigerung": {
-    "datum": "2026-10-15",
-    "zeit": "10:00",
-    "ort": "Relais du Valais, Rte de l'Abbaye 35, 1963 Vétroz"
-   },
-   "eingabefrist": "2026-09-03",
-   "verwertung": {
-    "durch": "pfand"
-   },
-   "amt": {
-    "name": "Office des poursuites des districts de Sion, Hérens et Conthey",
-    "adresse": "Rue de la Piscine 10, 1950 Sion",
-    "email": "pascal.walker@admin.vs.ch",
-    "web": "www.vs.ch/web/spf/encheres."
-   },
-   "quelle": {
-    "nummer": "SB01-0000004919",
-    "id": "1f9abd5a-a7fe-46e6-8a50-6f0507125c78",
-    "url": "https://www.shab.ch/#!/search/publications/detail/1f9abd5a-a7fe-46e6-8a50-6f0507125c78",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/1f9abd5a-a7fe-46e6-8a50-6f0507125c78/xml",
-    "datum": "2026-08-14",
-    "sprache": "fr"
-   },
-   "lat": 46.21133041381836,
-   "lon": 7.196495532989502,
-   "genau": false
-  },
   {
    "id": "SB01-0000004973",
    "art": "betreibung",
@@ -9346,6 +9047,50 @@
    "genau": false
   },
   {
+   "id": "SB01-0000005086",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "EFH",
+   "titel": "Einfamilienhaus in Einfamilienhaus",
+   "kanton": "AG",
+   "grundstueckNr": [],
+   "egrid": [
+    "CH188605117841"
+   ],
+   "egid": [],
+   "adresse": {
+    "plz": "1336",
+    "ort": "Einfamilienhaus"
+   },
+   "schaetzung": 820000,
+   "beschreibung": "Liegenschaft Boniswil / 1336\nEinfamilienhaus, Worben 11, 5706 Boniswil\nPlan Nr. 32, Worben\nCH188605117841\nBetreibungsamtliche Schätzung: CHF 820'000.00\nDie Verwertung erfolgt auf Verlangen des gesetzlichen Grundpfandgläubigers.",
+   "steigerung": {
+    "datum": "2027-04-27",
+    "zeit": "14:30",
+    "ort": "Alter Singsaal, Oberdorfstrasse 15, 5703 Seon"
+   },
+   "eingabefrist": "2027-01-06",
+   "verwertung": {
+    "durch": "pfand",
+    "gesetzlich": true
+   },
+   "amt": {
+    "name": "Regionales Betreibungsamt Seon",
+    "adresse": "Egliswilerstrasse 30, 5703 Seon"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005086",
+    "id": "c442b99f-9ed0-42ea-ba4f-83aac591d3b5",
+    "url": "https://www.shab.ch/#!/search/publications/detail/c442b99f-9ed0-42ea-ba4f-83aac591d3b5",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/c442b99f-9ed0-42ea-ba4f-83aac591d3b5/xml",
+    "datum": "2026-11-30",
+    "sprache": "de"
+   },
+   "lat": 47.6786003112793,
+   "lon": 8.598370552062988,
+   "genau": false
+  },
+  {
    "id": "SB01-0000005034",
    "art": "betreibung",
    "status": "aktiv",
@@ -9623,6 +9368,117 @@
     "fossil": true,
     "klasse": 1122
    }
+  },
+  {
+   "id": "SB01-0000005106",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "Grundstueck",
+   "titel": "Grundstück in Melide",
+   "kanton": "TI",
+   "gemeinde": "Melide",
+   "grundbuch": "Melide",
+   "grundstueckNr": [],
+   "egrid": [],
+   "egid": [],
+   "schaetzung": 938356,
+   "beschreibung": "In territorio del Comune di Melide (RFD)\nPart. 509\nUbicazione Rotondo\nA mq 260 Edificio\nB mq 10 Edificio\nNE mq 1673 Superficie non edificata (rivestimento duro, humus, bosco)\nIntestatario del fondo: MALANGONE Antonietta, 15.08.1963 (III proprietario)\nValore di stima Ufficiale CHF 938'356.00\nValore di stima Peritale CHF 3'055'000.00",
+   "steigerung": {
+    "datum": "2027-06-10",
+    "zeit": "14:15",
+    "ort": "Sala Consiglio Comunale di Mendrisio, Piazza Municipio 13, 6850 Mendrisio"
+   },
+   "eingabefrist": "2026-12-20",
+   "amt": {
+    "name": "Ufficio esecuzione di Mendrisio",
+    "adresse": "Via Pollini 29, 6850 Mendrisio",
+    "web": "www.ti.ch/aste"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005106",
+    "id": "bc60f671-ac35-445d-abcd-690240c43ff8",
+    "url": "https://www.shab.ch/#!/search/publications/detail/bc60f671-ac35-445d-abcd-690240c43ff8",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/bc60f671-ac35-445d-abcd-690240c43ff8/xml",
+    "datum": "2026-11-30",
+    "sprache": "it"
+   },
+   "lat": 45.95760726928711,
+   "lon": 8.950925827026367,
+   "genau": false
+  },
+  {
+   "id": "SB01-0000005110",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "ETW",
+   "titel": "Eigentumswohnung in Chiasso",
+   "kanton": "TI",
+   "gemeinde": "Chiasso",
+   "grundbuch": "Chiasso",
+   "grundstueckNr": [],
+   "egrid": [],
+   "egid": [],
+   "schaetzung": 86520,
+   "beschreibung": "In territorio del Comune di Chiasso (RFD)\nFoglio PPP 27859 (162/1000) comproprietà del fondo Part. 913\ncon diritto esclusivo sull’unità 2, al piano terreno, composta di: atrio, cucina, soggiorno, due camere, bagno, balcone.\nValore di stima Ufficiale CHF 86'520.96\nValore di stima Peritale CHF 240'000.00",
+   "steigerung": {
+    "datum": "2027-06-10",
+    "zeit": "15:15",
+    "ort": "Sala Consiglio Comunale di Mendrisio, Piazza Municipio 13, 6850 Mendrisio"
+   },
+   "eingabefrist": "2026-12-20",
+   "amt": {
+    "name": "Ufficio esecuzione di Mendrisio",
+    "adresse": "Via Pollini 29, 6850 Mendrisio",
+    "web": "www.ti.ch/aste"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005110",
+    "id": "923b6045-c66c-4c19-ac69-050215306b61",
+    "url": "https://www.shab.ch/#!/search/publications/detail/923b6045-c66c-4c19-ac69-050215306b61",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/923b6045-c66c-4c19-ac69-050215306b61/xml",
+    "datum": "2026-11-30",
+    "sprache": "it"
+   },
+   "lat": 45.82905578613281,
+   "lon": 9.014520645141602,
+   "genau": false
+  },
+  {
+   "id": "SB01-0000005107",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "ETW",
+   "titel": "Eigentumswohnung in Collina d’Oro-Motagnola",
+   "kanton": "TI",
+   "gemeinde": "Collina d’Oro-Motagnola",
+   "grundbuch": "Collina d’Oro-Motagnola",
+   "grundstueckNr": [],
+   "egrid": [],
+   "egid": [],
+   "schaetzung": 1021403,
+   "beschreibung": "In territorio del Comune di Collina d’Oro-Motagnola (RFD)\nFoglio PPP 28829 (187/1000) comproprietà del fondo Part. 2267\ncon diritto esclusivo sull’appartamento n. 2 composto da: atrio, cucina, soggiorno-pranzo, 3 camere, 3 depositi, doccia, bagno-doccia e lavanderia al II.P; come al piano di ripartizione.\nValore di stima Ufficiale CHF 1'021'403.35\nValore di stima Peritale CHF 2'178'335.00",
+   "steigerung": {
+    "datum": "2027-06-10",
+    "zeit": "14:45",
+    "ort": "Sala Consiglio Comunale di Mendrisio, Piazza Municipio 13, 6850 Mendrisio"
+   },
+   "eingabefrist": "2026-12-20",
+   "amt": {
+    "name": "Ufficio esecuzione di Mendrisio",
+    "adresse": "Via Pollini 29, 6850 Mendrisio",
+    "web": "www.ti.ch/aste"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005107",
+    "id": "5d25bcc7-2cb7-4d4b-965f-ca52fe89026b",
+    "url": "https://www.shab.ch/#!/search/publications/detail/5d25bcc7-2cb7-4d4b-965f-ca52fe89026b",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/5d25bcc7-2cb7-4d4b-965f-ca52fe89026b/xml",
+    "datum": "2026-11-30",
+    "sprache": "it"
+   },
+   "lat": 45.977108001708984,
+   "lon": 8.913573265075684,
+   "genau": false
   },
   {
    "id": "SB01-0000005050",
