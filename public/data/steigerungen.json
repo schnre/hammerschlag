@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T16:58:12.107Z",
+ "stand": "2026-12-01T23:55:43.719Z",
  "demo": false,
  "version": 3,
  "objekte": [
@@ -2645,7 +2645,7 @@
   {
    "id": "SB01-0000004990",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Rümlang",
    "kanton": "ZH",
@@ -9200,6 +9200,118 @@
    "lat": 45.989749908447266,
    "lon": 8.877185821533203,
    "genau": false
+  },
+  {
+   "id": "SB01-0000005102",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "EFH",
+   "titel": "Einfamilienhaus in Founex",
+   "kanton": "VD",
+   "gemeinde": "Founex",
+   "grundbuch": "Founex",
+   "grundstueckNr": [],
+   "egrid": [],
+   "egid": [],
+   "adresse": {
+    "strasse": "Route de Céligny 10",
+    "ort": "Founex"
+   },
+   "schaetzung": 11500000,
+   "beschreibung": "Parcelle RF 241, fo 1010, &#34;Peudex&#34;, Route de Céligny 10, sise à Founex, en nature de : Bâtiments/Constructions, Habitation (ECA 133) 77 m², Habitation (ECA 134) 241 m². Habitation et garage (ECA 540) 92 m². Couvert (30 m2) (ECA 698). Couvert (62 m2) (ECA 364)\nBâtiment (ECA 1282) 63 m². Jardin 6'613 m². Surface totale 7'086 m². Estimation fiscale (2007) Fr. 11'500'000.00. Estimation selon rapport d'expertise: Fr. 12'000'000.00",
+   "steigerung": {
+    "datum": "2027-05-05",
+    "zeit": "14:00",
+    "ort": "Nyon, Avenue Reverdil 2, salle des ventes juridiques (3ème étage) de l'Office soussigné"
+   },
+   "eingabefrist": "2027-01-06",
+   "verwertung": {
+    "durch": "pfand",
+    "rang": 2
+   },
+   "amt": {
+    "name": "Offices des poursuites du district de Nyon",
+    "adresse": "Avenue Reverdil 2, 1260 Nyon 2"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005102",
+    "id": "738af562-3839-408d-a14e-8b22b852457c",
+    "url": "https://www.shab.ch/#!/search/publications/detail/738af562-3839-408d-a14e-8b22b852457c",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/738af562-3839-408d-a14e-8b22b852457c/xml",
+    "datum": "2026-12-01",
+    "sprache": "fr"
+   },
+   "lat": 46.33788299560547,
+   "lon": 6.195557117462158,
+   "genau": true,
+   "gebaeude": {
+    "egid": "809765",
+    "baujahr": 1818,
+    "geschosse": 3,
+    "wohnungen": 1,
+    "grundflaeche": 237,
+    "heizung": "Heizöl",
+    "fossil": true,
+    "klasse": 1110,
+    "wohnflaeche": 280,
+    "zimmer": 10
+   }
+  },
+  {
+   "id": "SB01-0000005103",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "EFH",
+   "titel": "Einfamilienhaus in Crans",
+   "kanton": "VD",
+   "gemeinde": "Crans",
+   "grundbuch": "Crans",
+   "grundstueckNr": [],
+   "egrid": [],
+   "egid": [],
+   "adresse": {
+    "strasse": "Chemin du Bois-Neuf 16",
+    "ort": "Crans"
+   },
+   "schaetzung": 13600000,
+   "beschreibung": "Parcelle RF n° 752 sise sur la commune de Crans, &#34;Bois Neuf&#34;, Chemin du Bois-Neuf 16, en nature de: Habitation et garage (ECA 1067) 658 m², Bâtiment (ECA1082) 35 m², Bassin 74 m², Autre revêtement dur 357 m², Jardin 3'741 m². Estimation fiscale (2013) Fr. 13'600'000.00. Estimation selon rapport d'expertise Fr. 10'330'000.00",
+   "steigerung": {
+    "datum": "2027-05-05",
+    "zeit": "10:00",
+    "ort": "Nyon, Avenue Reverdil 2, salle des ventes juridiques (3ème étage) de l'Office soussigné"
+   },
+   "eingabefrist": "2027-01-06",
+   "verwertung": {
+    "durch": "pfand",
+    "rang": 4
+   },
+   "amt": {
+    "name": "Offices des poursuites du district de Nyon",
+    "adresse": "Avenue Reverdil 2, 1260 Nyon 2"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005103",
+    "id": "e5910ef1-99c5-4634-8854-699b6953c3ce",
+    "url": "https://www.shab.ch/#!/search/publications/detail/e5910ef1-99c5-4634-8854-699b6953c3ce",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/e5910ef1-99c5-4634-8854-699b6953c3ce/xml",
+    "datum": "2026-12-01",
+    "sprache": "fr"
+   },
+   "lat": 46.36857604980469,
+   "lon": 6.217182159423828,
+   "genau": true,
+   "gebaeude": {
+    "egid": "280080324",
+    "baujahr": 2011,
+    "geschosse": 3,
+    "wohnungen": 2,
+    "grundflaeche": 658,
+    "heizung": "Heizöl",
+    "fossil": true,
+    "klasse": 1121,
+    "wohnflaeche": 1186,
+    "zimmer": 8
+   }
   },
   {
    "id": "SB01-0000005093",
