@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T23:55:43.719Z",
+ "stand": "2026-12-03T05:05:28.727Z",
  "demo": false,
  "version": 3,
  "objekte": [
@@ -2705,7 +2705,7 @@
   {
    "id": "SB01-0000004987",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "Sonstiges",
    "titel": "Objekt in Crans-Montana",
    "kanton": "VS",
@@ -2747,7 +2747,7 @@
   {
    "id": "SB01-0000004971",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Beinwil am See",
    "kanton": "AG",
@@ -2807,7 +2807,7 @@
   {
    "id": "SB01-0000004983",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Erlinsbach",
    "kanton": "AG",
@@ -2863,7 +2863,7 @@
   {
    "id": "SB01-0000004968",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus, 7 Zimmer in Lupsingen",
    "kanton": "BL",
@@ -2921,7 +2921,7 @@
   {
    "id": "SB01-0000004945",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Bulle",
    "kanton": "FR",
@@ -2973,7 +2973,7 @@
   {
    "id": "SB01-0000004944",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Bulle",
    "kanton": "FR",
@@ -3025,7 +3025,7 @@
   {
    "id": "SB01-0000004937",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Schwarzenburg",
    "kanton": "BE",
