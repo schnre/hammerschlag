@@ -1,51 +1,8 @@
 {
- "stand": "2026-12-03T05:05:28.727Z",
+ "stand": "2026-12-04T05:59:08.900Z",
  "demo": false,
  "version": 3,
  "objekte": [
-  {
-   "id": "SB01-0000004973",
-   "art": "betreibung",
-   "status": "vorbei",
-   "kategorie": "ETW",
-   "titel": "Eigentumswohnung in Stäfa",
-   "kanton": "ZH",
-   "gemeinde": "Stäfa",
-   "grundbuch": "Stäfa",
-   "grundstueckNr": [
-    "8693",
-    "8631",
-    "12706"
-   ],
-   "egrid": [],
-   "egid": [],
-   "schaetzung": 2040000,
-   "beschreibung": "Grundstück\nIn der Gemeinde Stäfa : 5 1/2 –Zimmerwohnung Nr. 4 im 1. Ober-\ngeschoss mit Keller Nr. 4 im Untergeschoss, Stockwerkeinheit Nr. 4.19\nGrundbuchblatt 8693, Stockwerkeigentum, 145/1000 Miteigentum an Grundbuch Blatt 8631, Kataster 12706, mit Sonderrecht an der 5 1/2 –Zimmerwohnung Nr. 4 im 1. Obergeschoss mit Keller Nr. 4 im Untergeschoss, Stockwerkeinheit Nr. 4.19\nGrenzen laut Grundbuchplan, Anmerkungen, Vormerkungen und Dienstbarkeiten laut Grundbuchauszug.\nRechtskräftige betreibungsamtliche Schätzung\nFr. 2'040'000.00\nDie Verwertung erfolgt auf Verlangen der der betreibenden Gläubiger.\nRechtskräftiges Lastenverzeichnis und Steigerungsbedingungen\nvom 10.06.2026\nmit Auflage vom 23.06.2026 bis 02.07.2026\n(Rechtskraft vom 11.09.2026)",
-   "steigerung": {
-    "datum": "2026-10-19",
-    "zeit": "10:00",
-    "ort": "Kleiner Gemeindesaal, Zentrum Leue, Alte Landstrasse 250, 8708 Männedorf"
-   },
-   "auflage": "10.06.2026",
-   "lage": {
-    "stock": 3101
-   },
-   "amt": {
-    "name": "Betreibungsamt Pfannenstiel",
-    "adresse": "Bahnhofstrasse 6, 8708 Männedorf"
-   },
-   "quelle": {
-    "nummer": "SB01-0000004973",
-    "id": "89f217d2-503f-41e4-9b55-5c296120dad3",
-    "url": "https://www.shab.ch/#!/search/publications/detail/89f217d2-503f-41e4-9b55-5c296120dad3",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/89f217d2-503f-41e4-9b55-5c296120dad3/xml",
-    "datum": "2026-09-17",
-    "sprache": "de"
-   },
-   "lat": 47.24928283691406,
-   "lon": 8.728805541992188,
-   "genau": false
-  },
   {
    "id": "SB01-0000004963",
    "art": "betreibung",
@@ -3067,7 +3024,7 @@
   {
    "id": "KK08-0000001123",
    "art": "konkurs",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "ETW",
    "titel": "Eigentumswohnung, 3 Zimmer in Basel",
    "kanton": "BS",
@@ -3130,7 +3087,7 @@
   {
    "id": "SB01-0000005008",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Auw",
    "kanton": "AG",
@@ -5303,6 +5260,48 @@
    "genau": false
   },
   {
+   "id": "KK08-0000001137",
+   "art": "konkurs",
+   "status": "aktiv",
+   "kategorie": "EFH",
+   "titel": "Einfamilienhaus in Gambarogno-Indemini",
+   "kanton": "TI",
+   "gemeinde": "Gambarogno-Indemini",
+   "grundbuch": "Gambarogno-Indemini",
+   "grundstueckNr": [
+    "51"
+   ],
+   "egrid": [],
+   "egid": [],
+   "schaetzung": 132718,
+   "beschreibung": "Beni immobili siti nel territorio del Comune di Gambarogno-Indemini, zona RFD.\nComune: GAMBAROGNO-INDEMINI\nNumero fondo: 51\nSuperficie totale: m² 170\nUbicazione: Piazza\nCOPERTURA DEL SUOLO\nA m² 83 EDIFICIO\nB m² 1 EDIFICIO\nNE m² 86 SUPERFICIE NON EDIFICATA\n- HUMUS\nPROPRIETA'\nQuote di comproprietà\nA 1/2 HELLER MAX RENE', 16.07.1956\nB 1/2 HELLER VERENA, 10.07.1955\nValore ufficiale di stima dell'intero fondo: CHF 132'718.00.\nValore ufficiale di stima della quota A 1/2: CHF 66'359.00.\nValore di stima peritale dell'intero fondo: CHF 320'000.00.\nValore di stima peritale della quota A 1/2: CHF 160'000.00.\nNotabene: la realizzazione è limitata alla quota A) 1/2 intestata a Heller Max.",
+   "steigerung": {
+    "datum": "2027-01-26",
+    "zeit": "09:45",
+    "ort": "presso la sala A al pianterreno dello stabile amministrativo di Locarno, Via della Posta 9, 6600 Locarno."
+   },
+   "auflage": "28.12.2026",
+   "verwertung": {
+    "durch": "konkurs"
+   },
+   "amt": {
+    "name": "Ufficio fallimenti di Locarno e valli",
+    "adresse": "Via della Posta 9, 6600 Locarno",
+    "web": "www.ti.ch/aste."
+   },
+   "quelle": {
+    "nummer": "KK08-0000001137",
+    "id": "c9ce9e87-b402-4f44-bcaa-f351d3880931",
+    "url": "https://www.shab.ch/#!/search/publications/detail/c9ce9e87-b402-4f44-bcaa-f351d3880931",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/c9ce9e87-b402-4f44-bcaa-f351d3880931/xml",
+    "datum": "2026-12-04",
+    "sprache": "it"
+   },
+   "lat": 46.118350982666016,
+   "lon": 8.811278343200684,
+   "genau": false
+  },
+  {
    "id": "SB01-0000005012",
    "art": "betreibung",
    "status": "aktiv",
@@ -6475,6 +6474,90 @@
    "genau": false
   },
   {
+   "id": "SB01-0000005111",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "EFH",
+   "titel": "Einfamilienhaus, 5½ Zimmer in Egg",
+   "kanton": "ZH",
+   "gemeinde": "Egg",
+   "grundbuch": "Egg",
+   "grundstueckNr": [
+    "1864",
+    "5238"
+   ],
+   "egrid": [],
+   "egid": [],
+   "schaetzung": 3300000,
+   "zimmer": 5.5,
+   "beschreibung": "In der Gemeinde Egg: - Liegenschaft, Grundregister Blatt 982, Kataster Nr. 1864, Plan 29, freistehendes 5.5-Zimmer Einfamilienhaus mit Doppelgarage und Aussenschwimmbad, Im Langhans 4, 8132 Egg ZH, 1'449 m2 Gesamtfläche, mit folgender Aufteilung: Gebäude: 11 m2 Nebengebäude, 197 m2 Gebäude Wohnen, GVZ-Nummer 19201111, Bodenbedeckung: 58 m2 Wasserbecken, 1'022 m2 Gartenanlage, 161 m2 befestigte Fläche, 208 m2 Gebäude - Liegenschaft, Grundregister Blatt 1873, Kataster Nr. 5238, Plan 29, Zufahrt zur Garage, 70 m2 Gesamtfläche, mit folgender Aufteilung: Bodenbedeckung: 69 m2 Strasse, Weg, 1 m2 Gartenanlage\nGrenzen laut Katasterplan. Anmerkungen, Vormerkungen und Dienstbarkeiten laut Grundbuchauszug.\nWeitere Informationen (insbesondere Schätzungsprotokoll) zum Steigerungsobjekt werden auf dem digitalen Immobilienmarktplatz www.homegate.ch aufgeschaltet.\nRechtskräftige betreibungsamtliche Schätzung: Fr. 3'300'000.00 (Grundregister Blatt 982 + 1873)\nDie Verwertung erfolgt auf Verlangen eines Pfändungsgläubigers.",
+   "steigerung": {
+    "datum": "2027-02-16",
+    "zeit": "14:00",
+    "ort": "Stadthaus West, 1. OG, Theoriesaal Nr. 105, Oberlandstrasse 82, 8610 Uster"
+   },
+   "besichtigung": "06.01.2027",
+   "eingabefrist": "2027-01-06",
+   "verwertung": {
+    "durch": "pfaendung"
+   },
+   "amt": {
+    "name": "Betreibungsamt Uster",
+    "adresse": "Oberlandstrasse 82, 8610 Uster",
+    "email": "betreibungsamt@uster.ch",
+    "telefon": "044 944 75 75",
+    "web": "www.homegate.ch"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005111",
+    "id": "669ed56e-f530-435b-98eb-869db3a2392a",
+    "url": "https://www.shab.ch/#!/search/publications/detail/669ed56e-f530-435b-98eb-869db3a2392a",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/669ed56e-f530-435b-98eb-869db3a2392a/xml",
+    "datum": "2026-12-04",
+    "sprache": "de"
+   },
+   "lat": 47.298072814941406,
+   "lon": 8.696166038513184,
+   "genau": false
+  },
+  {
+   "id": "SB01-0000005077",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "EFH",
+   "titel": "Einfamilienhaus in Riviera-Lodrino",
+   "kanton": "TI",
+   "gemeinde": "Riviera-Lodrino",
+   "grundbuch": "Riviera-Lodrino",
+   "grundstueckNr": [],
+   "egrid": [],
+   "egid": [],
+   "schaetzung": 214293,
+   "beschreibung": "Quota di comproprietà A di 1/2 del fondo base n. 3312 RFD di Riviera-Lodrino\nUbicazione: Sóta Vérsc\nA m² 129 EDIFICIO\nB m² 23 EDIFICIO\nNE m² 410 SUPERFICIE NON EDIFICATA\n- RIVESTIMENTO DURO\n- HUMUS\nValore di stima ufficiale del fondo n. 3312: CHF214'293.00\nValore di stima peritale del fondo n. 3312: CHF 620'000.00\nValore di stima peritale della quota A di 1/2 del fondo base n. 3312: CHF 310'000.00\nQuota di comproprietà A di 1/2: Hoti Muharem\nQuota di comproprietà B di 1/2: Hoti Alessia\nLe perizie possono essere consultate a partire dal 04.12.2026 al seguente link: www.ti.ch/aste",
+   "steigerung": {
+    "datum": "2027-02-16",
+    "zeit": "11:00",
+    "ort": "Ufficio di esecuzione, sala conferenze A, al pianterreno dello Stabile Amministrativo, Via della Posta 9, 6600 Locarno"
+   },
+   "eingabefrist": "2027-01-07",
+   "amt": {
+    "name": "Ufficio esecuzione e fallimenti di Riviera",
+    "adresse": "Via Lucomagno 19, 6710 Biasca",
+    "web": "www.ti.ch/aste"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005077",
+    "id": "f6705cb3-138c-4356-a076-d81ae399d3cb",
+    "url": "https://www.shab.ch/#!/search/publications/detail/f6705cb3-138c-4356-a076-d81ae399d3cb",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/f6705cb3-138c-4356-a076-d81ae399d3cb/xml",
+    "datum": "2026-12-04",
+    "sprache": "it"
+   },
+   "lat": 46.30417251586914,
+   "lon": 8.985231399536133,
+   "genau": false
+  },
+  {
    "id": "SB01-0000005024",
    "art": "betreibung",
    "status": "aktiv",
@@ -6813,6 +6896,82 @@
    }
   },
   {
+   "id": "SB01-0000005078",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "EFH",
+   "titel": "Einfamilienhaus in Giornico",
+   "kanton": "TI",
+   "gemeinde": "Giornico",
+   "grundbuch": "Giornico",
+   "grundstueckNr": [],
+   "egrid": [],
+   "egid": [],
+   "schaetzung": 128466,
+   "beschreibung": "Fondo base n. 410 RFD di Giornico\nUbicazione: Giornico\nA m² 93 EDIFICIO\nNE m² 111 SUPERFICIE NON EDIFICATA\n- HUMUS\nValore di stima ufficiale del fondo base n. 410: CHF 128'466.00\nValore di stima peritale del fondo base n. 410: CHF 335'000.00\nLa perizia può essere consultata a partire dal 04.12.2026 al seguente link: www.ti.ch/aste",
+   "steigerung": {
+    "datum": "2027-02-18",
+    "zeit": "09:15",
+    "ort": "Ufficio di esecuzione, sala conferenze A, al pianterreno dello Stabile Amministrativo, Via della Posta 9, 6600 Locarno"
+   },
+   "eingabefrist": "2027-01-07",
+   "amt": {
+    "name": "Ufficio esecuzione di Leventina",
+    "adresse": "Piazza Stefano Franscini 3B, 6760 Faido",
+    "web": "www.ti.ch/aste"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005078",
+    "id": "8fe8258a-b2d3-4763-a6d8-776a7dae535f",
+    "url": "https://www.shab.ch/#!/search/publications/detail/8fe8258a-b2d3-4763-a6d8-776a7dae535f",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/8fe8258a-b2d3-4763-a6d8-776a7dae535f/xml",
+    "datum": "2026-12-04",
+    "sprache": "it"
+   },
+   "lat": 46.39352035522461,
+   "lon": 8.865928649902344,
+   "genau": false
+  },
+  {
+   "id": "SB01-0000005080",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "Sonstiges",
+   "titel": "Objekt in Pollegio",
+   "kanton": "TI",
+   "gemeinde": "Pollegio",
+   "grundbuch": "Pollegio",
+   "grundstueckNr": [
+    "103"
+   ],
+   "egrid": [],
+   "egid": [],
+   "schaetzung": 390581,
+   "beschreibung": "Fondo n. 103 RFD di Pollegio\nubicazione: Pollegio\nb m² 14 piazzale\nc m² 22 corte\nA m² 189 fabbr.abitato\nValore complessivo di stima ufficiale: CHF 390'581.00\nValore complessivo di stima peritale: CHF 699'600.00\nLe perizie possono essere consultate a partire dal 04.12.2026 al seguente link: www.ti.ch/aste",
+   "steigerung": {
+    "datum": "2027-02-18",
+    "zeit": "11:00",
+    "ort": "Ufficio di esecuzione, sala conferenze A, al pianterreno dello Stabile Amministrativo, Via della Posta 9, 6600 Locarno."
+   },
+   "eingabefrist": "2027-01-07",
+   "amt": {
+    "name": "Ufficio esecuzione di Blenio",
+    "adresse": "Via Bosco Ciossera 10, 6716 Acquarossa",
+    "web": "www.ti.ch/aste"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005080",
+    "id": "0cdd3a50-3688-4ef3-9e60-b944a16b8100",
+    "url": "https://www.shab.ch/#!/search/publications/detail/0cdd3a50-3688-4ef3-9e60-b944a16b8100",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/0cdd3a50-3688-4ef3-9e60-b944a16b8100/xml",
+    "datum": "2026-12-04",
+    "sprache": "it"
+   },
+   "lat": 46.372310638427734,
+   "lon": 8.946630477905273,
+   "genau": false
+  },
+  {
    "id": "SB01-0000005023",
    "art": "betreibung",
    "status": "aktiv",
@@ -7131,6 +7290,43 @@
     "datum": "2026-11-20",
     "sprache": "fr"
    }
+  },
+  {
+   "id": "SB01-0000005082",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "EFH",
+   "titel": "Einfamilienhaus in Sant'Antonino",
+   "kanton": "TI",
+   "gemeinde": "Sant'Antonino",
+   "grundbuch": "Sant'Antonino",
+   "grundstueckNr": [],
+   "egrid": [],
+   "egid": [],
+   "schaetzung": 1954500,
+   "beschreibung": "Fondo base n. 302 RFD nel territorio del comune di Sant'Antonino\nUbicazione: CHIOSSA PEDRELLI\nA m² 285 EDIFICIO\nNE m² 1'801 SUPERFICIE NON EDIFICATA\n- RIVESTIMENTO DURO\n- HUMUS\nValore di stima ufficiale complessivo del fondo: CHF 1'954'500.00\nValore di stima peritale complessivo del fondo: CHF 5'427'000.00\nLa perizia può essere consultata a partire dal 04.12.2026 al seguente link: www.ti.ch/aste",
+   "steigerung": {
+    "datum": "2027-02-23",
+    "zeit": "09:15",
+    "ort": "Ufficio di esecuzione, sala conferenze A, al pianterreno dello Stabile Amministrativo, Via della Posta 9, 6600 Locarno."
+   },
+   "eingabefrist": "2027-01-07",
+   "amt": {
+    "name": "Ufficio di esecuzione di Bellinzona",
+    "adresse": "Viale Henri Guisan 3, 6501 Bellinzona",
+    "web": "www.ti.ch/aste"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005082",
+    "id": "c3b00545-46e6-4459-b620-9b1100bca6a2",
+    "url": "https://www.shab.ch/#!/search/publications/detail/c3b00545-46e6-4459-b620-9b1100bca6a2",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/c3b00545-46e6-4459-b620-9b1100bca6a2/xml",
+    "datum": "2026-12-04",
+    "sprache": "it"
+   },
+   "lat": 46.15145492553711,
+   "lon": 8.980461120605469,
+   "genau": false
   },
   {
    "id": "SB01-0000005032",
@@ -7582,6 +7778,67 @@
     "fossil": true,
     "klasse": 1121,
     "wohnflaeche": 195,
+    "zimmer": 6
+   }
+  },
+  {
+   "id": "SB01-0000005120",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "EFH",
+   "titel": "Objekt in Wallisellen",
+   "kanton": "ZH",
+   "gemeinde": "Wallisellen",
+   "grundbuch": "Wallisellen",
+   "grundstueckNr": [
+    "648",
+    "668"
+   ],
+   "egrid": [],
+   "egid": [],
+   "adresse": {
+    "strasse": "Schwarzackerstrasse 34",
+    "ort": "Wallisellen"
+   },
+   "schaetzung": 1500000,
+   "beschreibung": "In der Gemeinde Wallisellen: GBBl 648, Kataster 668, freistehendes 3-Familienhaus, Schwarzackerstrasse 34.\nGrenzen laut Grundbuchplan. Anmerkungen, Vormerkungen und Dienstbarkeiten laut Grundbuchauszug.",
+   "steigerung": {
+    "datum": "2027-03-03",
+    "zeit": "14:00",
+    "ort": "Restaurant zum Doktorhaus, Alte Winterthurerstrasse 31, 8304 Wallisellen"
+   },
+   "besichtigung": "12.01.2027, 14:00 Uhr",
+   "auflage": "19.01.2027",
+   "eingabefrist": "2027-01-06",
+   "verwertung": {
+    "durch": "pfaendung"
+   },
+   "amt": {
+    "name": "Betreibungsamt Wallisellen/Dietlikon",
+    "adresse": "Zentralstrasse 9, 8304 Wallisellen",
+    "web": "www.wallisellen.ch/versteigerung"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005120",
+    "id": "471095e5-b269-40db-9bce-a50ce9fff493",
+    "url": "https://www.shab.ch/#!/search/publications/detail/471095e5-b269-40db-9bce-a50ce9fff493",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/471095e5-b269-40db-9bce-a50ce9fff493/xml",
+    "datum": "2026-12-04",
+    "sprache": "de"
+   },
+   "lat": 47.41442108154297,
+   "lon": 8.586230278015137,
+   "genau": true,
+   "gebaeude": {
+    "egid": "27118",
+    "baujahr": 1910,
+    "geschosse": 3,
+    "wohnungen": 1,
+    "grundflaeche": 97,
+    "heizung": "Gas",
+    "fossil": true,
+    "klasse": 1110,
+    "wohnflaeche": 140,
     "zimmer": 6
    }
   },
@@ -8442,6 +8699,46 @@
     "fossil": true,
     "klasse": 1122
    }
+  },
+  {
+   "id": "SB01-0000005112",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "EFH",
+   "titel": "Einfamilienhaus in Grenchen Nr",
+   "kanton": "SO",
+   "gemeinde": "Grenchen Nr",
+   "grundbuch": "Grenchen Nr",
+   "grundstueckNr": [],
+   "egrid": [],
+   "egid": [],
+   "schaetzung": 345000,
+   "beschreibung": "Grundbuch Grenchen Nr. 1653, 368 m2, Wohnhaus Nr. 18 an der Ziegelmattstrasse, Katasterwert: Fr. 81'700.00, Gebäudeversicherung: Fr. 250'200.00, betreibungsamtliche Schatzung: Fr. 345'000.00",
+   "steigerung": {
+    "datum": "2027-03-19",
+    "zeit": "14:00",
+    "ort": "Parktheater Grenchen, Lindenstrasse 41, 2540 Grenchen, Jurasaal"
+   },
+   "eingabefrist": "2027-01-06",
+   "verwertung": {
+    "durch": "pfand",
+    "gesetzlich": true
+   },
+   "amt": {
+    "name": "Betreibungsamt Grenchen-Bettlach",
+    "adresse": "Marktplatz 22, 2540 Grenchen"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005112",
+    "id": "b2fd74e0-8a9b-45ed-a29c-888a0bc32285",
+    "url": "https://www.shab.ch/#!/search/publications/detail/b2fd74e0-8a9b-45ed-a29c-888a0bc32285",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/b2fd74e0-8a9b-45ed-a29c-888a0bc32285/xml",
+    "datum": "2026-12-04",
+    "sprache": "de"
+   },
+   "lat": 47.19990921020508,
+   "lon": 7.3800787925720215,
+   "genau": false
   },
   {
    "id": "SB01-0000005003",
