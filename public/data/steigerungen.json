@@ -1,118 +1,8 @@
 {
- "stand": "2026-12-04T05:59:08.900Z",
+ "stand": "2026-12-05T14:24:59.732Z",
  "demo": false,
  "version": 3,
  "objekte": [
-  {
-   "id": "SB01-0000004963",
-   "art": "betreibung",
-   "status": "vorbei",
-   "kategorie": "EFH",
-   "titel": "Einfamilienhaus in Saignelégier",
-   "kanton": "JU",
-   "gemeinde": "Saignelégier-Saignelégier",
-   "grundbuch": "Saignelégier-Saignelégier",
-   "grundstueckNr": [],
-   "egrid": [],
-   "egid": [],
-   "adresse": {
-    "strasse": "Chemin Combe la Noire 16",
-    "plz": "2350",
-    "ort": "Saignelégier"
-   },
-   "flaecheGrundstueck": 885,
-   "beschreibung": "Immeuble feuillet n° 1144 du ban de Saignelégier-Saignelégier\nChemin Combe la Noire 16, 2350 Saignelégier\nMaison individuelle, Surface 885 m²\nAssurance incendie: CHF 723'400.00\nValeur actuelle officielle CHF 386'100.00 (2020)\nValeur vénale fixée par l’expert : CHF 690'000.00\nConstruction en 2004 comme maison d’habitation individuelle avec garage privé. Le bâtiment massif comprenant 2 niveaux principaux et un sous-sol. Consulter l’expertise pour de plus amples renseignements.\nRECTIFICATION\nVisite de l'immeuble : vendredi 25 septembre 2026 à 10h00 (et non 9h00 comme précédemment publié) sur réservation au 032 420 46 13 / laetitia.pose@jura.ch",
-   "steigerung": {
-    "datum": "2026-10-20",
-    "zeit": "10:00",
-    "ort": "Salle des ventes à Porrentruy, Rue Auguste-Cuenin 15"
-   },
-   "besichtigung": "25.09.2026",
-   "eingabefrist": "2026-09-09",
-   "amt": {
-    "name": "Office des poursuites et faillites du canton du Jura",
-    "adresse": "Rue Auguste-Cuenin 15, 2900 Porrentruy",
-    "email": "laetitia.pose@jura.ch"
-   },
-   "quelle": {
-    "nummer": "SB01-0000004963",
-    "id": "a5525474-8352-4f9d-9898-1338c4f82386",
-    "url": "https://www.shab.ch/#!/search/publications/detail/a5525474-8352-4f9d-9898-1338c4f82386",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/a5525474-8352-4f9d-9898-1338c4f82386/xml",
-    "datum": "2026-09-10",
-    "sprache": "fr"
-   },
-   "lat": 47.26177215576172,
-   "lon": 7.004109859466553,
-   "genau": true,
-   "gebaeude": {
-    "egid": "190037827",
-    "baujahr": 2005,
-    "geschosse": 2,
-    "wohnungen": 1,
-    "grundflaeche": 148,
-    "heizung": "Heizöl",
-    "fossil": true,
-    "klasse": 1110,
-    "wohnflaeche": 117,
-    "zimmer": 5
-   }
-  },
-  {
-   "id": "SB01-0000004927",
-   "art": "betreibung",
-   "status": "vorbei",
-   "kategorie": "EFH",
-   "titel": "Einfamilienhaus in Saignelégie r",
-   "kanton": "JU",
-   "gemeinde": "Saignelégier-Saignelégier",
-   "grundbuch": "Saignelégier-Saignelégier",
-   "grundstueckNr": [],
-   "egrid": [],
-   "egid": [],
-   "adresse": {
-    "strasse": "Chemin Combe la Noire 16",
-    "plz": "2350",
-    "ort": "Saignelégie r"
-   },
-   "flaecheGrundstueck": 885,
-   "beschreibung": "Immeuble feuillet n° 1144 du ban de Saignelégier-Saignelégier\nChemin Combe la Noire 16, 2350 Saignelégie r\nMaison individuelle, Surface 885 m²\nAssurance incendie: CHF 723'400.00\nValeur actuelle officielle CHF 386'100.00 (2020)\nValeur vénale fixée par l’expert : CHF 690'000.00\nConstruction en 2004 comme maison d’habitation individuelle avec garage privé. Le bâtiment massif comprenant 2 niveaux principaux et un sous-sol. Consulter l’expertise pour de plus amples renseignements.\nVisite de l'immeuble : vendredi 25 septembre 2026 à 9h00 sur réservation au 032 420 46 13 / laetitia.pose@jura.ch",
-   "steigerung": {
-    "datum": "2026-10-20",
-    "zeit": "10:00",
-    "ort": "Salle des ventes à Porrentruy, Rue Auguste-Cuenin 15."
-   },
-   "besichtigung": "25.09.2026, 09:00 Uhr",
-   "eingabefrist": "2026-09-09",
-   "amt": {
-    "name": "Office des poursuites et faillites du canton du Jura",
-    "adresse": "Rue Auguste-Cuenin 15, 2900 Porrentruy",
-    "email": "laetitia.pose@jura.ch"
-   },
-   "quelle": {
-    "nummer": "SB01-0000004927",
-    "id": "6ef691cc-a71e-466e-bf82-da0987b868e7",
-    "url": "https://www.shab.ch/#!/search/publications/detail/6ef691cc-a71e-466e-bf82-da0987b868e7",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/6ef691cc-a71e-466e-bf82-da0987b868e7/xml",
-    "datum": "2026-09-03",
-    "sprache": "fr"
-   },
-   "lat": 47.26177215576172,
-   "lon": 7.004109859466553,
-   "genau": true,
-   "gebaeude": {
-    "egid": "190037827",
-    "baujahr": 2005,
-    "geschosse": 2,
-    "wohnungen": 1,
-    "grundflaeche": 148,
-    "heizung": "Heizöl",
-    "fossil": true,
-    "klasse": 1110,
-    "wohnflaeche": 117,
-    "zimmer": 5
-   }
-  },
   {
    "id": "KK08-0000001104",
    "art": "konkurs",
@@ -3142,7 +3032,7 @@
   {
    "id": "KK08-0000001126",
    "art": "konkurs",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Objekt in Rümlang",
    "kanton": "ZH",
@@ -3201,7 +3091,7 @@
   {
    "id": "SB01-0000004887",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "ETW",
    "titel": "Eigentumswohnung in Valbroye",
    "kanton": "VD",
@@ -3245,7 +3135,7 @@
   {
    "id": "SB01-0000004911",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "ETW",
    "titel": "Eigentumswohnung in Bevaix",
    "kanton": "NE",
