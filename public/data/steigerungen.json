@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T18:59:54.970Z",
+ "stand": "2026-12-10T20:55:29.072Z",
  "demo": false,
  "version": 3,
  "objekte": [
@@ -2968,7 +2968,7 @@
   {
    "id": "KK08-0000001118",
    "art": "konkurs",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "ETW",
    "titel": "Eigentumswohnung in Salvan",
    "kanton": "VS",
@@ -3008,7 +3008,7 @@
   {
    "id": "SB01-0000004867",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "MFH",
    "titel": "Objekt, 4½ Zimmer in Kloten",
    "kanton": "ZH",
@@ -7112,6 +7112,60 @@
     "fossil": false,
     "klasse": 1110,
     "wohnflaeche": 297,
+    "zimmer": 7
+   }
+  },
+  {
+   "id": "SB01-0000005108",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "EFH",
+   "titel": "Einfamilienhaus in Grandfontaine",
+   "kanton": "JU",
+   "gemeinde": "Grandfontaine",
+   "grundbuch": "Grandfontaine",
+   "grundstueckNr": [],
+   "egrid": [],
+   "egid": [],
+   "adresse": {
+    "strasse": "Rue des Lilas 1",
+    "ort": "Grandfontaine"
+   },
+   "schaetzung": 300000,
+   "beschreibung": "Biens-fonds n° 2048 et n° 2133 du ban de Grandfontaine (un seul lot)\nN° 2048 : Rue des Lilas 1, maison, route, chemin, autre revêtement dur\nN° 2133 : Rue des Lilas 3, garage, route, chemin, autre revêtement dur, jardin\nAssurance incendie : CHF 550'000.- et CHF 55'000.--\nSurface des parcelles : 217 m 2 et 290 m 2\nValeurs officielles : CHF 204’000.- et CHF 22'040.-\nEstimation de l’Office des poursuites selon rapport d’expert : CHF 300'000.- et CHF 20'000.-\nDescription :\nN° 2048 : bâtiment contigu construit vers 1800, situé en zone centre ancien, comprenant 1 appartement sur 2 niveaux, combles, sous-sol partiellement excavé, annexe mitoyenne 1 niveau.\nN° 2133 : construction de 1978, 1 niveau avec 2 réduits, 1 garage pour 1 voiture et 1 couvert ouvert.\nTravaux d’entretien à prévoir à court terme.\nBien-fonds n° 2085 du ban de Grandfontaine\nChemin des Romains n° 31, maison, n° 31A, autre bâtiment, autre revêtement dur, jardin\nAssurance incendie : CHF 590'000.- et CHF 90'000.-\nSurface de la parcelle : 1’583 m 2\nValeur officielle : CHF 465'820.-\nEstimation de l’Office des poursuites selon rapport d’expert : CHF 575'000.-\nDescription :\nN° 31 / habitation : bâtiment de 2005 de 1 niveau en U comprenant 1 appartement de 4.5 pces + dépendances et piscine intérieure à réviser.\nN° 31A / annexe séparée : bâtiment de 1 niveau comprenant 1 garage double, locaux loisirs avec cuisinette, four à pizza et cheminée, terrasse couverte ouverte sur 2 côtés.\nTravaux d’entretien et de révision à prévoir",
+   "steigerung": {
+    "datum": "2027-02-24",
+    "zeit": "10:00",
+    "ort": "Salle des ventes de l'Office des poursuites et faillites, Rue Auguste-Cuenin 15, 2900 Porrentruy"
+   },
+   "besichtigung": "27.01.2027",
+   "eingabefrist": "2027-01-06",
+   "amt": {
+    "name": "Office des poursuites et faillites du canton du Jura",
+    "adresse": "Rue Auguste-Cuenin 15, 2900 Porrentruy",
+    "email": "christine.meyer@jura.ch"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005108",
+    "id": "0e1051a1-242b-43dc-9a09-8d64dc94535e",
+    "url": "https://www.shab.ch/#!/search/publications/detail/0e1051a1-242b-43dc-9a09-8d64dc94535e",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/0e1051a1-242b-43dc-9a09-8d64dc94535e/xml",
+    "datum": "2026-12-10",
+    "sprache": "fr"
+   },
+   "lat": 47.39204406738281,
+   "lon": 6.939380645751953,
+   "genau": true,
+   "gebaeude": {
+    "egid": "983877",
+    "baujahr": 1999,
+    "geschosse": 4,
+    "wohnungen": 1,
+    "grundflaeche": 105,
+    "heizung": "unbestimmt",
+    "fossil": false,
+    "klasse": 1110,
+    "wohnflaeche": 70,
     "zimmer": 7
    }
   },
