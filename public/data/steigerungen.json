@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T20:55:29.072Z",
+ "stand": "2026-12-11T21:59:48.698Z",
  "demo": false,
  "version": 3,
  "objekte": [
@@ -3068,7 +3068,7 @@
   {
    "id": "SB01-0000004986",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Dompierre",
    "kanton": "FR",
@@ -3125,7 +3125,7 @@
   {
    "id": "SB01-0000004997",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "Sonstiges",
    "titel": "Objekt in Savièse",
    "kanton": "VS",
@@ -3168,7 +3168,7 @@
   {
    "id": "KK08-0000001119",
    "art": "konkurs",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Objekt in Vevey",
    "kanton": "VD",
@@ -3225,7 +3225,7 @@
   {
    "id": "SB01-0000004955",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Balterswil [183 m²]",
    "kanton": "TG",
@@ -3287,7 +3287,7 @@
   {
    "id": "SB01-0000004728",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Biasca",
    "kanton": "TI",
@@ -3326,7 +3326,7 @@
   {
    "id": "SB01-0000004726",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Faido-Sobrio",
    "kanton": "TI",
@@ -3363,7 +3363,7 @@
   {
    "id": "SB01-0000004889",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "ETW",
    "titel": "Eigentumswohnung in Nyon",
    "kanton": "VD",
@@ -5474,6 +5474,49 @@
    }
   },
   {
+   "id": "SB01-0000005115",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "Gewerbe",
+   "titel": "Gewerbeobjekt in Nendaz",
+   "kanton": "VS",
+   "gemeinde": "Nendaz",
+   "grundbuch": "Nendaz",
+   "grundstueckNr": [
+    "3130"
+   ],
+   "egrid": [],
+   "egid": [],
+   "schaetzung": 170000,
+   "beschreibung": "Dépôt avec bureau à Haute-Nendaz\nParcelle N° 3130, plan N° 17, nom local : &#34;Le Tsâblo&#34;, commune de Nendaz, surface totale : 267 m2, mensuration fédérale, bâtiment(s) : 102 m2, autre revêtement dur : 98 m2, jardin: 67 m2.\nEstimation de l'office selon rapport d'expertise: CHF 170'000.00",
+   "steigerung": {
+    "datum": "2027-02-04",
+    "zeit": "11:00",
+    "ort": "Relais du Valais, Rte de l'Abbaye 35, 1963 Vétroz"
+   },
+   "eingabefrist": "2027-01-04",
+   "verwertung": {
+    "durch": "pfaendung"
+   },
+   "amt": {
+    "name": "Office des poursuites des districts de Sion, Hérens et Conthey",
+    "adresse": "Rue de la Piscine 10, 1950 Sion",
+    "email": "pascal.walker@admin.vs.ch",
+    "web": "www.vs.ch/web/spf/encheres."
+   },
+   "quelle": {
+    "nummer": "SB01-0000005115",
+    "id": "d441fc0e-2cf0-44f6-8bcc-fa56f59dd949",
+    "url": "https://www.shab.ch/#!/search/publications/detail/d441fc0e-2cf0-44f6-8bcc-fa56f59dd949",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/d441fc0e-2cf0-44f6-8bcc-fa56f59dd949/xml",
+    "datum": "2026-12-11",
+    "sprache": "fr"
+   },
+   "lat": 46.135921478271484,
+   "lon": 7.3205060958862305,
+   "genau": false
+  },
+  {
    "id": "SB01-0000005030",
    "art": "betreibung",
    "status": "aktiv",
@@ -6039,6 +6082,58 @@
    }
   },
   {
+   "id": "SB01-0000005127",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "EFH",
+   "titel": "Objekt in Moosleerau",
+   "kanton": "AG",
+   "grundstueckNr": [],
+   "egrid": [],
+   "egid": [],
+   "adresse": {
+    "strasse": "Hubelstrasse 460",
+    "plz": "5054",
+    "ort": "Moosleerau"
+   },
+   "schaetzung": 1230000,
+   "beschreibung": "Liegenschaft Moosleerau 4277/895 und Miteigentumsanteile 4277/898-0-4, 898-0-5 &amp; 898-0-8\nHubelstrasse 460, 5054 Moosleerau\nRechtskräftige betreibungsamtliche Schätzung für das Grundstück: Fr. 1'230'000.00",
+   "steigerung": {
+    "datum": "2027-02-15",
+    "zeit": "13:30",
+    "ort": "Feuerwehrlokal, Breiteweg 4, 5040 Schöftland"
+   },
+   "auflage": "20.01.2027 bis 29.01.2027",
+   "eingabefrist": "2027-01-06",
+   "amt": {
+    "name": "Betreibungsamt Schöftland",
+    "adresse": "Bahnhofstrasse 5, 5040 Schöftland"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005127",
+    "id": "0b9248b7-ddbc-40e7-8c8d-d46b92e3259d",
+    "url": "https://www.shab.ch/#!/search/publications/detail/0b9248b7-ddbc-40e7-8c8d-d46b92e3259d",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/0b9248b7-ddbc-40e7-8c8d-d46b92e3259d/xml",
+    "datum": "2026-12-11",
+    "sprache": "de"
+   },
+   "lat": 47.267337799072266,
+   "lon": 8.063141822814941,
+   "genau": true,
+   "gebaeude": {
+    "egid": "191999266",
+    "baujahr": 2024,
+    "geschosse": 2,
+    "wohnungen": 1,
+    "grundflaeche": 88,
+    "heizung": "Luft (Wärmepumpe)",
+    "fossil": false,
+    "klasse": 1110,
+    "wohnflaeche": 150,
+    "zimmer": 5
+   }
+  },
+  {
    "id": "SB01-0000005060",
    "art": "betreibung",
    "status": "aktiv",
@@ -6400,6 +6495,48 @@
     "wohnflaeche": 130,
     "zimmer": 5
    }
+  },
+  {
+   "id": "SB01-0000005116",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "Grundstueck",
+   "titel": "Grundstück in Delley-Portalban",
+   "kanton": "FR",
+   "gemeinde": "Delley-Portalban",
+   "grundbuch": "Delley-Portalban",
+   "grundstueckNr": [
+    "292"
+   ],
+   "egrid": [],
+   "egid": [],
+   "schaetzung": 27728,
+   "beschreibung": "Bien-fonds no 292, commune de Delley-Portalban, au lieu dit Les Côtes, soit :\nChamp, pré, pâturage, Forêt de 6'932 m2\nEstimation de l'Office : CHF 27'728.00",
+   "steigerung": {
+    "datum": "2027-02-17",
+    "zeit": "14:00",
+    "ort": "Salle des vente de l'office des Poursuites de la Broye, Rue St-Laurent 5, 1470 Estavayer-le-Lac"
+   },
+   "eingabefrist": "2027-01-06",
+   "verwertung": {
+    "durch": "pfand",
+    "rang": 1
+   },
+   "amt": {
+    "name": "Office des poursuites de la Broye",
+    "adresse": "Rue Saint Laurent 5, 1470 Estavayer-le-Lac"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005116",
+    "id": "a365727e-44d3-4b2f-a41f-a612a781ae97",
+    "url": "https://www.shab.ch/#!/search/publications/detail/a365727e-44d3-4b2f-a41f-a612a781ae97",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/a365727e-44d3-4b2f-a41f-a612a781ae97/xml",
+    "datum": "2026-12-11",
+    "sprache": "fr"
+   },
+   "lat": 46.92584228515625,
+   "lon": 6.9407854080200195,
+   "genau": false
   },
   {
    "id": "SB01-0000004914",
@@ -7747,6 +7884,55 @@
    }
   },
   {
+   "id": "SB01-0000005113",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "Grundstueck",
+   "titel": "Grundstück in Tägerwilen",
+   "kanton": "TG",
+   "gemeinde": "Tägerwilen",
+   "grundbuch": "Tägerwilen",
+   "grundstueckNr": [
+    "1336"
+   ],
+   "egrid": [],
+   "egid": [],
+   "adresse": {
+    "strasse": "Forenbühlstrasse 16",
+    "plz": "8274",
+    "ort": "Tägerwilen"
+   },
+   "schaetzung": 1350000,
+   "beschreibung": "Grundstück Nr. 1336 im Grundbuch Tägerwilen, Plan Nr. 35, Forenbühlstrasse 16, 8274 Tägerwilen\n561 m2\nGebäude 133 m2\nGartenanlage 428 m2\nAnmerkungen, Vormerkungen und Dienstbarkeiten gemäss Grundbuchauszug\nBetreibungsamtliche Schätzung: CHF 1'350'000.00\nDer Gläubigerin, welche beziehungsweise dem Gläubiger, welcher die Verwertung verlangt hat, sowie der Schuldnerin beziehungsweise dem Schuldner und den Pfandeigentümerinnen und Pfandeigentümern wird mitgeteilt, dass Sie innert 10 Tagen - seit Mitteilung der Schätzung - beim Bezirksgericht Kreuzlingen, Konstanzerstrasse 13, 8280 Kreuzlingen, gegen Bevorschussung der Kosten eine neue Schätzung durch Sachverständige im Sinne von Art. 9 Abs. 2 VZG verlangen können, andernfalls die festgesetzte Schätzung rechtskräftig wird.",
+   "steigerung": {
+    "datum": "2027-03-08",
+    "zeit": "10:00",
+    "ort": "Ausbildungszentrum Galgenholz, Mehrzwecksaal, Thurstrasse 85, 8500 Frauenfeld"
+   },
+   "besichtigung": "16.02.2027, 14:00 Uhr",
+   "eingabefrist": "2027-01-06",
+   "verwertung": {
+    "durch": "pfand",
+    "gesetzlich": true
+   },
+   "amt": {
+    "name": "Betreibungsamt Bezirk Kreuzlingen",
+    "adresse": "Bachstrasse 10, 8280 Kreuzlingen",
+    "email": "betreibungsamt.kreuzlingen@tg.ch"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005113",
+    "id": "4650e43a-1129-44c3-b991-902eaca24b1a",
+    "url": "https://www.shab.ch/#!/search/publications/detail/4650e43a-1129-44c3-b991-902eaca24b1a",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/4650e43a-1129-44c3-b991-902eaca24b1a/xml",
+    "datum": "2026-12-11",
+    "sprache": "de"
+   },
+   "lat": 47.649871826171875,
+   "lon": 9.127981185913086,
+   "genau": true
+  },
+  {
    "id": "SB01-0000004949",
    "art": "betreibung",
    "status": "aktiv",
@@ -8476,6 +8662,44 @@
    },
    "lat": 47.19990921020508,
    "lon": 7.3800787925720215,
+   "genau": false
+  },
+  {
+   "id": "SB01-0000005126",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "EFH",
+   "titel": "Einfamilienhaus in Chaux-de-Fonds",
+   "kanton": "NE",
+   "gemeinde": "Chaux-de-Fonds",
+   "grundbuch": "Chaux-de-Fonds",
+   "grundstueckNr": [
+    "18768"
+   ],
+   "egrid": [],
+   "egid": [],
+   "beschreibung": "Villa individuelle\nDésignation des biens-fonds à vendre :\nBien-fonds no 18768 du cadastre de La Chaux-de-Fonds :\nPlan folio 306, Les Crêtets\njardin (485 m²), accès, place\n(98 m²) habitation N° de construction 12488, Bois-du-Couvent 128 (269 m²)\nProvenance: 10564\nSurface totale 852 m²\nEstimation cadastrale 2021 : 1'354’000.00 francs\nBien-fonds no 18832 du cadastre de La Chaux-de-Fonds :\nPlan folio 385, Le Foulet, Nom(s) de rue(s) : Bois-du-Couvent\npré-champ (580 m²) route,\nchemin (2 m²)\nProvenance: 17137\nSurface totale 582 m²\nEstimation cadastrale 2013 : 200.00 francs\nBien-fonds no 19740 du cadastre de La Chaux-de-Fonds :\nPlan folio 306, Le Foulet; Nom de rue : Bois-du-Couvent\njardin (514 m²), route, chemin (2 m²), accès, place (159 m²)\nProvenance: 1954\nSurface totale 675 m²\nEstimation cadastrale 2021 : 62'000.00 francs\nEstimation officielle 2026 : 1'987'500.00 francs pour les 3 biens-fonds",
+   "steigerung": {
+    "datum": "2027-03-19",
+    "zeit": "14:00",
+    "ort": "Avenue Léopold-Robert 63, 2ème étage, salle no 3, 2300 La Chaux-de-Fonds"
+   },
+   "eingabefrist": "2027-01-04",
+   "amt": {
+    "name": "Office des poursuites du canton de Neuchâtel",
+    "adresse": "Avenue Léopold-Robert 63, 2300 La Chaux-de-Fonds",
+    "email": "belma.omerovic@ne.ch"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005126",
+    "id": "a599919a-5dff-45fb-bf11-3a1e5d2bbb2f",
+    "url": "https://www.shab.ch/#!/search/publications/detail/a599919a-5dff-45fb-bf11-3a1e5d2bbb2f",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/a599919a-5dff-45fb-bf11-3a1e5d2bbb2f/xml",
+    "datum": "2026-12-11",
+    "sprache": "fr"
+   },
+   "lat": 47.11421203613281,
+   "lon": 6.84379243850708,
    "genau": false
   },
   {
@@ -9628,6 +9852,48 @@
    "genau": false
   },
   {
+   "id": "SB01-0000005122",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "ETW",
+   "titel": "Eigentumswohnung in Etoy",
+   "kanton": "VD",
+   "gemeinde": "Etoy",
+   "grundbuch": "Etoy",
+   "grundstueckNr": [],
+   "egrid": [],
+   "egid": [],
+   "schaetzung": 520000,
+   "beschreibung": "- Parcelle PPE RF 1503-1, de la commune d’Etoy, route d’Allaman 30D, représentant une quote-part de 140/1'000 de la parcelle de base RF 1503, avec droit exclusif sur : rez-de-chaussée : local commercial, étage : local commercial, constituant le lot 1 des plans.\n- Parcelle PPE RF 1503-2, de la commune d’Etoy, route d’Allaman 30D, représentant une quote-part de 74/1'000 de la parcelle de base RF 1503, avec droit exclusif sur : rez-de-chaussée : local commercial, constituant le lot 2 des plans.\nDescription de la parcelle RF 1503 :\nBâtiment(s) : 477 m2\nAccès, place privée : 1'232 m2\nJardin : 338 m2\nSurface totale : 2'047 m2\nEstimation de l'office des deux parcelles en bloc : Fr. 520'000.00 (selon rapport d'expertise)\nLa réalisation est requise ensuite de saisie.",
+   "steigerung": {
+    "datum": "2027-06-18",
+    "zeit": "14:00",
+    "ort": "au bureau de l'office, salle de conférence, 5ème étage, Place Saint-Louis 4, 1110 Morges"
+   },
+   "eingabefrist": "2027-01-06",
+   "verwertung": {
+    "durch": "pfaendung"
+   },
+   "lage": {
+    "stock": 3100
+   },
+   "amt": {
+    "name": "Office des poursuites du district de Morges",
+    "adresse": "Place Saint-Louis 4, 1110 Morges"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005122",
+    "id": "bb3bafc7-5fc0-49e4-a4e9-4c199f1b63d3",
+    "url": "https://www.shab.ch/#!/search/publications/detail/bb3bafc7-5fc0-49e4-a4e9-4c199f1b63d3",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/bb3bafc7-5fc0-49e4-a4e9-4c199f1b63d3/xml",
+    "datum": "2026-12-11",
+    "sprache": "fr"
+   },
+   "lat": 46.48495101928711,
+   "lon": 6.420003890991211,
+   "genau": false
+  },
+  {
    "id": "SB01-0000005050",
    "art": "betreibung",
    "status": "aktiv",
@@ -10707,6 +10973,39 @@
     "klasse": 1122,
     "zimmer": 31
    }
+  },
+  {
+   "id": "SB06-0000007844",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "Sonstiges",
+   "titel": "Objekt in Frauenfeld",
+   "kanton": "TG",
+   "gemeinde": "Hauptwil-Gottshaus",
+   "grundbuch": "Hauptwil-Gottshaus",
+   "grundstueckNr": [],
+   "egrid": [],
+   "egid": [],
+   "adresse": {
+    "plz": "8500",
+    "ort": "Frauenfeld"
+   },
+   "beschreibung": "Infolge Bezahlung der Forderung des Grundpfandgläubigers im 2. Rang wird die auf den 05.04.2027, 14.00 Uhr angesetzte Steigerung im Ausbildungszentrum Galgenholz, 8500 Frauenfeld, der Grundstücke Nr. 2236, 2246 und 2722, Grundbuch Hauptwil-Gottshaus, abgesagt.",
+   "amt": {
+    "name": "Betreibungsamt Bezirk Weinfelden",
+    "adresse": "Bahnhofstrasse 22, 8570 Weinfelden"
+   },
+   "quelle": {
+    "nummer": "SB06-0000007844",
+    "id": "db7c9b93-0fdc-4261-8171-b1e2929c5248",
+    "url": "https://www.shab.ch/#!/search/publications/detail/db7c9b93-0fdc-4261-8171-b1e2929c5248",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/db7c9b93-0fdc-4261-8171-b1e2929c5248/xml",
+    "datum": "2026-12-11",
+    "sprache": "de"
+   },
+   "lat": 47.5566520690918,
+   "lon": 8.906560897827148,
+   "genau": false
   }
  ]
 }
