@@ -1,115 +1,8 @@
 {
- "stand": "2026-12-14T22:44:09.153Z",
+ "stand": "2026-12-16T01:15:01.465Z",
  "demo": false,
  "version": 3,
  "objekte": [
-  {
-   "id": "SB01-0000004891",
-   "art": "betreibung",
-   "status": "vorbei",
-   "kategorie": "EFH",
-   "titel": "Einfamilienhaus in Pleigne",
-   "kanton": "JU",
-   "gemeinde": "Pleigne",
-   "grundbuch": "Pleigne",
-   "grundstueckNr": [],
-   "egrid": [],
-   "egid": [],
-   "adresse": {
-    "strasse": "Rue des Mayettes 6",
-    "ort": "Pleigne"
-   },
-   "flaecheGrundstueck": 955,
-   "beschreibung": "Feuillet no 1311 du ban de Pleigne\nDos le Môtie, bâtiment, ature revêtement dur, jardin, maison individuelle, Rue des Mayettes 6\nSurface : 955 m2\nValeur officielle : Fr. 407'100.-- (31.12.2017)\nValeur de l'expert : Fr. 600'000.--\nDescriptif :\nSous-sol : hall, buanderie, W.-C., douche, garage double.\nRez-de-chaussée : salle à manger, cuisine, économat, salon, couloir, salle de bains, 3 chambres, terrasse.\nEtage 1 : 2 chambres, local rangement, balcon.\nDate de la visite : le 8 octobre 2026 de 15h30 à 16h30.",
-   "steigerung": {
-    "datum": "2026-10-30",
-    "zeit": "14:00",
-    "ort": "Salle des ventes de l'Office des poursuites, Rue Auguste-Cuenin 15, 2900 Porrentruy"
-   },
-   "besichtigung": "08.10.2026, 15:30 Uhr",
-   "eingabefrist": "2026-09-10",
-   "amt": {
-    "name": "Office des poursuites et faillites du canton du Jura",
-    "adresse": "Rue Auguste-Cuenin 15, 2900 Porrentruy"
-   },
-   "quelle": {
-    "nummer": "SB01-0000004891",
-    "id": "f84917e8-ee96-4ee9-bd57-a088e76ddf63",
-    "url": "https://www.shab.ch/#!/search/publications/detail/f84917e8-ee96-4ee9-bd57-a088e76ddf63",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/f84917e8-ee96-4ee9-bd57-a088e76ddf63/xml",
-    "datum": "2026-08-20",
-    "sprache": "fr"
-   },
-   "lat": 47.40968322753906,
-   "lon": 7.294235706329346,
-   "genau": true,
-   "gebaeude": {
-    "egid": "191473212",
-    "baujahr": 2016,
-    "geschosse": 3,
-    "wohnungen": 1,
-    "grundflaeche": 221,
-    "heizung": "unbestimmt",
-    "fossil": false,
-    "klasse": 1110,
-    "wohnflaeche": 150,
-    "zimmer": 7
-   }
-  },
-  {
-   "id": "SB01-0000004888",
-   "art": "betreibung",
-   "status": "vorbei",
-   "kategorie": "EFH",
-   "titel": "Einfamilienhaus in Ederswiler",
-   "kanton": "JU",
-   "gemeinde": "Ederswiler",
-   "grundbuch": "Ederswiler",
-   "grundstueckNr": [],
-   "egrid": [],
-   "egid": [],
-   "adresse": {
-    "strasse": "Chemin des Saules 1",
-    "ort": "Ederswiler"
-   },
-   "schaetzung": 600000,
-   "flaecheGrundstueck": 653,
-   "beschreibung": "Feuillet no 706 du ban d'Ederswiler\nBâtiment, route, chemin, maison individuelle Chemin des Saules 1\nSurface : 653 m2\nValeur officielle : Fr. 240'700.-- (2015)\nEstimation de l'expert : Fr. 600'000.--\nDescriptif :\nSous-sol : cage d’escalier, buanderie, cave, couloir, local musique, chaufferie, garage, couvert à voiture extérieur.\nRez-de-chaussée : cuisine, salle à manger, entrée, W.-C., salon, véranda, couloir, 2 chambres, salle de bains.\nCombles : combles, réduits.\nVisite de l'immeuble : le 8 octobre 2026 de 14h00 à 15h00.",
-   "steigerung": {
-    "datum": "2026-10-30",
-    "zeit": "10:00",
-    "ort": "Salle des ventes de l'Office des poursuites, Rue Auguste-Cuenin 15, 2900 Porrentruy"
-   },
-   "besichtigung": "08.10.2026, 14:00 Uhr",
-   "eingabefrist": "2026-09-10",
-   "amt": {
-    "name": "Office des poursuites et faillites du canton du Jura",
-    "adresse": "Rue Auguste-Cuenin 15, 2900 Porrentruy"
-   },
-   "quelle": {
-    "nummer": "SB01-0000004888",
-    "id": "dfe75a1f-f095-44c8-820d-948794ac2ef9",
-    "url": "https://www.shab.ch/#!/search/publications/detail/dfe75a1f-f095-44c8-820d-948794ac2ef9",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/dfe75a1f-f095-44c8-820d-948794ac2ef9/xml",
-    "datum": "2026-08-20",
-    "sprache": "fr"
-   },
-   "lat": 47.42757797241211,
-   "lon": 7.339131832122803,
-   "genau": true,
-   "gebaeude": {
-    "egid": "400002641",
-    "baujahr": 2002,
-    "geschosse": 2,
-    "wohnungen": 1,
-    "grundflaeche": 113,
-    "heizung": "Heizöl",
-    "fossil": true,
-    "klasse": 1110,
-    "wohnflaeche": 150,
-    "zimmer": 5
-   }
-  },
   {
    "id": "SB01-0000004885",
    "art": "betreibung",
@@ -3174,7 +3067,7 @@
   {
    "id": "SB01-0000005048",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "ETW",
    "titel": "Eigentumswohnung, 5½ Zimmer in Luzern Ost",
    "kanton": "LU",
@@ -3220,7 +3113,7 @@
   {
    "id": "KK08-0000001122",
    "art": "konkurs",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Reconvilier",
    "kanton": "BE",
@@ -3275,7 +3168,7 @@
   {
    "id": "SB01-0000005002",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "ETW",
    "titel": "Eigentumswohnung in Crans-Montana",
    "kanton": "VS",
@@ -3316,7 +3209,7 @@
   {
    "id": "SB01-0000004993",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "ETW",
    "titel": "Eigentumswohnung in Genthod",
    "kanton": "GE",
@@ -3363,7 +3256,7 @@
   {
    "id": "SB01-0000004932",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Nods",
    "kanton": "BE",
@@ -6905,6 +6798,69 @@
    "lat": 46.15145492553711,
    "lon": 8.980461120605469,
    "genau": false
+  },
+  {
+   "id": "SB01-0000005114",
+   "art": "betreibung",
+   "status": "aktiv",
+   "kategorie": "ETW",
+   "titel": "Eigentumswohnung, 3 Zimmer in Burgdorf",
+   "kanton": "VS",
+   "gemeinde": "Wiler - Adresse",
+   "grundbuch": "Wiler - Adresse",
+   "grundstueckNr": [
+    "52"
+   ],
+   "egrid": [],
+   "egid": [],
+   "adresse": {
+    "strasse": "Dunantstrasse 7C",
+    "plz": "3400",
+    "ort": "Burgdorf"
+   },
+   "schaetzung": 395,
+   "zimmer": 3,
+   "beschreibung": "Gemeinde Wiler - Adresse: Alpine Village Lauchernalp, Bordstrasse, 3918 Wiler\nStWE-Anteil Nr. 52/I-14 (GBV 1414/78/7), Anteilsquote 10/1000, Sonderrecht im Zentralgebäude an der 3-Zimmerwohnung 178 im 3. Stock und am Abstellraum 172 im 2. Stock\nHauptgrundstück Nr. 52 (GBV 1414/7), Plan Nr. 15, „Holz“, Gesamtfläche: 10‘069 m², Wohngebäude 489, 148 m², Wohngebäude 490, 148 m², Wohngebäude 491, 148 m², Wohngebäude 492, 149 m², Wohngebäude 493, 148 m², Wohngebäude 494, 148 m², übrige Gebäude 495, 31 m², Wohngebäude 496, 148 m², übrige Gebäude 497, 21 m², Wohngebäude 498, 521 m², übrige Gebäude 499, 68 m², Wohngebäude 500, 148 m², Strasse Weg, 1‘004 m², übrige befestigte, 96 m², Acker Wiese, 1‘069 m², Gartenanlage, 4‘502 m², Weide, 1‘572 m²\nRechtskräftige betreibungsamtliche Schatzung: CHF 395‘000.00",
+   "steigerung": {
+    "datum": "2027-02-23",
+    "zeit": "10:00",
+    "ort": "Landwirtschaftszentrum Visp (Aula), Talstrasse 3, 3930 Visp"
+   },
+   "besichtigung": "29.01.2027, 19:02 Uhr",
+   "eingabefrist": "2027-01-04",
+   "verwertung": {
+    "durch": "pfaendung"
+   },
+   "lage": {
+    "stock": 3103
+   },
+   "amt": {
+    "name": "Betreibungsamt Oberwallis",
+    "adresse": "Kantonsstrasse 6, 3930 Visp",
+    "email": "verwertung-ba-ow@admin.vs.ch",
+    "telefon": "027 606 16 70",
+    "web": "www.vs.ch/web/spf/encheres"
+   },
+   "quelle": {
+    "nummer": "SB01-0000005114",
+    "id": "9643eb52-421e-4484-97f6-97262ed6794e",
+    "url": "https://www.shab.ch/#!/search/publications/detail/9643eb52-421e-4484-97f6-97262ed6794e",
+    "xml": "https://amtsblattportal.ch/api/v1/publications/9643eb52-421e-4484-97f6-97262ed6794e/xml",
+    "datum": "2026-12-15",
+    "sprache": "de"
+   },
+   "lat": 47.06381607055664,
+   "lon": 7.614646911621094,
+   "genau": true,
+   "gebaeude": {
+    "egid": "190366880",
+    "baujahr": 2012,
+    "geschosse": 5,
+    "grundflaeche": 1133,
+    "heizung": "andere",
+    "fossil": false,
+    "klasse": 1220
+   }
   },
   {
    "id": "SB01-0000005032",
