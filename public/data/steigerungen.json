@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T16:00:12.396Z",
+ "stand": "2026-12-17T11:42:46.098Z",
  "demo": false,
  "version": 3,
  "objekte": [
@@ -3314,7 +3314,7 @@
   {
    "id": "SB06-0000007649",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "Gewerbe",
    "titel": "Gewerbeobjekt in Rain",
    "kanton": "LU",
@@ -3372,7 +3372,7 @@
   {
    "id": "KK08-0000001120",
    "art": "konkurs",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Saint-Maurice",
    "kanton": "VS",
@@ -3411,7 +3411,7 @@
   {
    "id": "SB01-0000004901",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Niedergösgen Nr",
    "kanton": "SO",
@@ -3447,7 +3447,7 @@
   {
    "id": "SB01-0000004965",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "Grundstueck",
    "titel": "Grundstück in Hägglingen",
    "kanton": "AG",
@@ -3494,7 +3494,7 @@
   {
    "id": "SB01-0000004903",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Schönenwerd Nr",
    "kanton": "SO",
@@ -3530,7 +3530,7 @@
   {
    "id": "SB01-0000004900",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Winznau Nr",
    "kanton": "SO",
@@ -3566,7 +3566,7 @@
   {
    "id": "SB01-0000004899",
    "art": "betreibung",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Trimbach Nr",
    "kanton": "SO",
