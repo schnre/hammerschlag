@@ -1,64 +1,8 @@
 {
- "stand": "2026-12-17T11:42:46.098Z",
+ "stand": "2026-12-19T10:48:38.479Z",
  "demo": false,
  "version": 3,
  "objekte": [
-  {
-   "id": "SB01-0000004885",
-   "art": "betreibung",
-   "status": "vorbei",
-   "kategorie": "MFH",
-   "titel": "Mehrfamilienhaus in Rorschach",
-   "kanton": "SG",
-   "grundstueckNr": [
-    "709",
-    "1775"
-   ],
-   "egrid": [],
-   "egid": [],
-   "adresse": {
-    "strasse": "Promenadenstrasse 92",
-    "plz": "9400",
-    "ort": "Rorschach"
-   },
-   "schaetzung": 1600000,
-   "beschreibung": "Grundstück Nr. 709, Promenadenstrasse 92, 9400 Rorschach\nMehrfamilienhaus Vers.-Nr. 249, Promenadenstrasse 92, 9400 Rorschach\nGesamtfläche 839 m 2 , Gebäude (148 m 2 ), Gartenanlage (691 m 2 )\nGrundstück Nr. 1775, Gallusweg, 9400 Rorschach\nGesamtfläche 589 m 2 , Gartenanlage (589 m 2 )\nDie beiden Grundstücke werden lediglich gesamthaft versteigert.\nBetreibungsamtliche Schätzung vom 5. Juni 2026:\nCHF 1'600'000.00\nBesichtigung des Steigerungsobjektes:\nDonnerstag, 22. Oktober 2026, von 16.00 - 17.00 Uhr, Interessenten können ohne Voranmeldung an der Besichtigung teilnehmen",
-   "steigerung": {
-    "datum": "2026-11-03",
-    "zeit": "15:00",
-    "ort": "Stadthof Rorschach, Saal B, Kirchstrasse 9, 9400 Rorschach"
-   },
-   "besichtigung": "22.10.2026, 16:00 Uhr",
-   "eingabefrist": "2026-08-31",
-   "amt": {
-    "name": "Betreibungsamt Region Rorschach",
-    "adresse": "St. Gallerstrasse 50, 9400 Rorschach",
-    "web": "www.rorschach.ch/abteilung/betreibungsamt."
-   },
-   "quelle": {
-    "nummer": "SB01-0000004885",
-    "id": "b62f692c-559f-407e-8f96-ddbf13051f51",
-    "url": "https://www.shab.ch/#!/search/publications/detail/b62f692c-559f-407e-8f96-ddbf13051f51",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/b62f692c-559f-407e-8f96-ddbf13051f51/xml",
-    "datum": "2026-08-11",
-    "sprache": "de"
-   },
-   "lat": 47.474464416503906,
-   "lon": 9.49303150177002,
-   "genau": true,
-   "gebaeude": {
-    "egid": "1718619",
-    "baujahr": 1999,
-    "geschosse": 3,
-    "wohnungen": 1,
-    "grundflaeche": 148,
-    "heizung": "Heizöl",
-    "fossil": true,
-    "klasse": 1110,
-    "wohnflaeche": 210,
-    "zimmer": 6
-   }
-  },
   {
    "id": "SB01-0000004890",
    "art": "betreibung",
@@ -3602,7 +3546,7 @@
   {
    "id": "KK08-0000001127",
    "art": "konkurs",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "EFH",
    "titel": "Einfamilienhaus in Baroche-Charmoille",
    "kanton": "JU",
@@ -3643,7 +3587,7 @@
   {
    "id": "KK08-0000001128",
    "art": "konkurs",
-   "status": "aktiv",
+   "status": "vorbei",
    "kategorie": "Gewerbe",
    "titel": "Gewerbeobjekt in Courchavon",
    "kanton": "JU",
