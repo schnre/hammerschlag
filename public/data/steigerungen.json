@@ -1,62 +1,8 @@
 {
- "stand": "2026-12-19T10:48:38.479Z",
+ "stand": "2026-12-20T10:52:11.731Z",
  "demo": false,
  "version": 3,
  "objekte": [
-  {
-   "id": "SB01-0000004890",
-   "art": "betreibung",
-   "status": "vorbei",
-   "kategorie": "EFH",
-   "titel": "Einfamilienhaus in Rorschach",
-   "kanton": "SG",
-   "grundstueckNr": [
-    "688"
-   ],
-   "egrid": [],
-   "egid": [],
-   "adresse": {
-    "strasse": "Signalstrasse 25",
-    "plz": "9400",
-    "ort": "Rorschach"
-   },
-   "schaetzung": 750000,
-   "beschreibung": "Grundstück Nr. 688, Signalstrasse 25, 9400 Rorschach\nEinfamilienhaus Vers.-Nr. 219, Signalstrasse 25, 9400 Rorschach\nGesamtfläche 156 m 2 , Gebäude (138 m 2 ), übrige befestigte Fläche (18 m 2 )\nBetreibungsamtliche Schätzung vom 2. Juni 2026:\nCHF 750'000.00\nBesichtigung des Steigerungsobjektes:\nDonnerstag, 22. Oktober 2026, von 14.00 - 15.00 Uhr, Interessenten können ohne Voranmeldung an der Besichtigung teilnehmen",
-   "steigerung": {
-    "datum": "2026-11-04",
-    "zeit": "14:00",
-    "ort": "Stadthof Rorschach, Saal B, Kirchstrasse 9, 9400 Rorschach"
-   },
-   "besichtigung": "22.10.2026, 14:00 Uhr",
-   "eingabefrist": "2026-08-31",
-   "amt": {
-    "name": "Betreibungsamt Region Rorschach",
-    "adresse": "St. Gallerstrasse 50, 9400 Rorschach",
-    "web": "www.rorschach.ch/abteilung/betreibungsamt."
-   },
-   "quelle": {
-    "nummer": "SB01-0000004890",
-    "id": "ffd65826-1ea5-48e2-8734-27d5c8bf079a",
-    "url": "https://www.shab.ch/#!/search/publications/detail/ffd65826-1ea5-48e2-8734-27d5c8bf079a",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/ffd65826-1ea5-48e2-8734-27d5c8bf079a/xml",
-    "datum": "2026-08-11",
-    "sprache": "de"
-   },
-   "lat": 47.47582244873047,
-   "lon": 9.491522789001465,
-   "genau": true,
-   "gebaeude": {
-    "egid": "1718642",
-    "baujahr": 1999,
-    "geschosse": 3,
-    "wohnungen": 2,
-    "grundflaeche": 138,
-    "heizung": "Heizöl",
-    "fossil": true,
-    "wohnflaeche": 120,
-    "zimmer": 6
-   }
-  },
   {
    "id": "SB01-0000004972",
    "art": "betreibung",
