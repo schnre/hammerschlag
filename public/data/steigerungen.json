@@ -1,57 +1,8 @@
 {
- "stand": "2026-12-24T12:31:11.219Z",
+ "stand": "2026-12-25T12:16:52.243Z",
  "demo": false,
  "version": 3,
  "objekte": [
-  {
-   "id": "SB01-0000004922",
-   "art": "betreibung",
-   "status": "vorbei",
-   "kategorie": "Grundstueck",
-   "titel": "Grundstück in Stein am Rhein",
-   "kanton": "SH",
-   "gemeinde": "Stein am Rhein",
-   "grundbuch": "Stein am Rhein",
-   "grundstueckNr": [
-    "906"
-   ],
-   "egrid": [
-    "CH830871545067"
-   ],
-   "egid": [],
-   "adresse": {
-    "strasse": "Wagenhauserstrasse 14",
-    "plz": "8260",
-    "ort": "Stein am Rhein"
-   },
-   "flaecheGrundstueck": 1287,
-   "beschreibung": "Liegenschaft Gemeinde Stein am Rhein\nGrundstück-Nr. 906\nE-GRID CH830871545067\nFläche 1287 m2\nPlan-Nr. 1\nLagebezeichnung Eschpi\nBodenbedeckung: Gebäude 225 m2, übrige befestigte Fläche 449 m2, Gartenanlage 613 m2\nGebäude: Wohngebäude 226 m2, Unterstand 18 m2, Wagenhauserstrasse 14 8260 Stein am Rhein",
-   "steigerung": {
-    "datum": "2026-11-09",
-    "zeit": "15:00",
-    "ort": "Kantonsratssaal, Rathausbogen 10, 1. Stockwerk, 8200 Schaffhausen"
-   },
-   "besichtigung": "28.05.2026, 09:07 Uhr",
-   "eingabefrist": "2026-06-04",
-   "verwertung": {
-    "durch": "pfaendung"
-   },
-   "amt": {
-    "name": "Betreibungsamt Schaffhausen",
-    "adresse": "Münsterplatz 31, 8200 Schaffhausen"
-   },
-   "quelle": {
-    "nummer": "SB01-0000004922",
-    "id": "4de8d1b2-befc-46f2-8f1f-4ae5e28a3ce7",
-    "url": "https://www.shab.ch/#!/search/publications/detail/4de8d1b2-befc-46f2-8f1f-4ae5e28a3ce7",
-    "xml": "https://amtsblattportal.ch/api/v1/publications/4de8d1b2-befc-46f2-8f1f-4ae5e28a3ce7/xml",
-    "datum": "2026-08-14",
-    "sprache": "de"
-   },
-   "lat": 47.65742111206055,
-   "lon": 8.856159210205078,
-   "genau": true
-  },
   {
    "id": "KK08-0000001114",
    "art": "konkurs",
